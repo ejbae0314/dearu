@@ -1,0 +1,156 @@
+/* header */
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  height: 60px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 500;
+  background-color: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+header .left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+header img {
+  width: 150px;
+}
+.main_nav ul {
+  display: flex;
+  gap: 1.5rem;
+}
+.user {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.user a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.user i {
+  display: none;
+}
+.search_bar {
+  width: 140px;
+  height: 50px;
+  border-radius: 5rem;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.search_bar:hover {
+  background-color: #f6dcf3;
+  color: #000;
+  font-weight: bold;
+}
+.search_bar i {
+  display: block;
+}
+.m_menu_btn {
+  display: none; /* 기본은 숨김 */
+}
+.m_menu_wrap {
+  position: fixed;
+  top: 0;
+  right: -200%;
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.8s;
+  background-color: #f6dcf3;
+  color: #222;
+}
+.m_menu_wrap.active {
+  right: 0; /* 화면 안으로 들어옴 */
+}
+
+/* 반응형 버튼 숨김 */
+.m_menu_btn {
+  display: none;
+}
+
+@media screen and (max-width: 1199px) {
+  /* header */
+  .main_nav ul {
+    gap: 1.5rem;
+  }
+  .user span {
+    display: none;
+  }
+  .user i {
+    font-size: 1.3rem;
+    display: block;
+  }
+  .user .cs {
+    display: none;
+  }
+  .search_bar {
+    width: 100px;
+    height: 40px;
+  }
+  .m_menu_btn {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  /* header */
+  header img {
+    width: 100px;
+  }
+  .main_nav ul {
+    display: none;
+  }
+  .user {
+    gap: 0.5rem;
+    font-size: 1.1rem;
+  }
+  .user i {
+    font-size: 1.1rem;
+  }
+  .search_bar {
+    display: none;
+  }
+  /* 모바일 메뉴 */
+  .m_menu_btn {
+    display: block !important;
+  }
+
+  .m_menu_wrap > a {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 10px;
+  }
+  .m_menu_wrap .m_gnb {
+    width: 100%;
+  }
+  .m_menu_wrap .m_gnb li a {
+    font-size: 1.3rem;
+    font-weight: bold;
+    display: block;
+    padding: 1rem;
+    text-align: center;
+  }
+}

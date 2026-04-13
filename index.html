@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/header.css">
+    <script src="js/index.js"></script>
+  </head>
+  <body>
+    <!-- 서브 헤더로 통일 -->
+    <header>
+      <div class="left">
+        <h1 class="logo">
+          <a href="index.html"><img src="img/logo_main.jpg" alt="" /></a>
+        </h1>
+        <nav class="main_nav">
+          <ul>
+            <li><a href="popup.html">팝업/이벤트</a></li>
+            <li><a href="brand.html">브랜드</a></li>
+            <li><a href="sub-fnb.html">F&B</a></li>
+            <li><a href="sub04.html">백화점 안내</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="user">
+        <a href="#"
+          ><i class="fa-regular fa-user"></i><span>로그인/회원</span></a
+        >
+        <a href="#"
+          ><i class="fa-solid fa-cart-shopping"></i><span>장바구니</span></a
+        >
+        <a href="#" class="cs"
+          ><i class="fa-solid fa-headset"></i><span>고객센터</span></a
+        >
+        <div class="search_bar">
+          <span>검색</span>
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <a href="#" class="m_menu_btn">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+
+      <div class="m_menu_wrap">
+       <a href="#" class="m_close_btn"><i class="fa-solid fa-xmark"></i></a>
+        <ul class="m_gnb">
+          <li><a href="popup.html">팝업/이벤트</a></li>
+          <li><a a href="brand.html">브랜드</a></li>
+          <li><a href="sub-fnb.html">F&B</a></li>
+          <li><a href="sub04.html">백화점 안내</a></li>
+        </ul>
+      </div>
+    </header>
+    <div id="visual" class="swiper mySwiper">
+      <ul class="swiper-wrapper">
+        <li class="swiper-slide">
+          <a href="#">
+            <!-- bg -->
+            <div class="txt_box">
+              <p class="brand">하트 기프팅 EVENT</p>
+              <p class="desc">화이트데이 하트 선물박스 + 위시카드 + 바이얼 3종</p>
+            </div>
+          </a>
+        </li>
+        <li class="swiper-slide">
+          <a href="#">
+            <!-- bg -->
+            <div class="txt_box">
+              <p class="brand">CHANEL</p>
+              <p class="desc">실용성과 자연스러운 우아함을 갖춘 CHANEL 25 백</p>
+            </div>
+          </a>
+        </li>
+        <li class="swiper-slide">
+          <a href="#">
+            <!-- bg -->
+            <div class="txt_box">
+              <p class="brand">cartier</p>
+              <p class="desc">
+                완벽한 비율로 완성된 새로운 클래식, LOVE 미디엄
+              </p>
+            </div>
+          </a>
+        </li>
+        <li class="swiper-slide">
+          <a href="#">
+            <!-- bg -->
+            <div class="txt_box">
+              <p class="brand">LE LABO</p>
+              <p class="desc">클래식 컬렉션</p>
+            </div>
+          </a>
+        </li>
+         <li class="swiper-slide">
+          <a href="#">
+            <!-- bg -->
+            <div class="txt_box">
+              <p class="brand">메종 마르지엘라 ✕ 젠틀몬스터 </p>
+              <p class="desc">세 번째 협업 컬렉션</p>
+            </div>
+          </a>
+        </li>
+       
+      </ul>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <!-- 컨텐츠 nav -->
+      <nav class="sub_nav">
+        <ul class="pc">
+          <li><a href="#con01">POP-UP</a></li>
+          <li><a href="#co02">MD PICK</a></li>
+          <li><a href="#con03">F&B</a></li>
+          <li><a href="#con04">VISIT</a></li>
+        </ul>
+        <ul class="mobile">
+          <li><a href="#con01">POP-UP</a></li>
+          <li><a href="#co02">MD PICK</a></li>
+          <li><a href="#con03-mo">F&B</a></li>
+          <li><a href="#con04">VISIT</a></li>
+        </ul>
+      </nav><search></search>
+    <!-- Visit -->
+
+
+    <!-- container -->
+
+    <div id="container">
+
+      <section id ="con01">
+        <div>
+          <h2>POP UP</h2>
+          <p>진행 중인 팝업</p>
+        </div>
+
+        <ul>
+          <li class="li_01">
+            <a href="#1">
+              <p class="pop">POP UP</p>
+              <h2 class="h21">Daisy Garden</h2>
+              <div class="long">
+                <!-- <p>설명글입니다 설명글입니다 설명글입니다 설명글입니다</p> -->
+                <p class="floor">1F, 26.02.28 - 26.04.19</p>
+              </div>
+            </a>
+          </li>
+          <li class="li_02">
+            <a href="#1">
+              <p class="pop">POP UP</p>
+              <h2 class="h22">Nike & SKIMS</h2>
+              <div class="long">
+                <!-- <p>설명글입니다 설명글입니다 설명글입니다 설명글입니다</p> -->
+                <p class="floor">2F, 26.03.09 - 26.05.23</p>
+              </div>
+            </a>
+          </li>
+          <li class="li_03">
+            <a href="#1">
+              <p class="pop">POP UP</p>
+              <h2>jo malone</h2>
+              <div class="long">
+                <!-- <p>설명글입니다 설명글입니다 설명글입니다 설명글입니다</p> -->
+                <p class="floor">B2F, 26.04.21 - 26.06.10</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- section co02 -->
+
+      <section id="co02">
+        <h2>MD Pick</h2>
+        <div class="content">
+          <div class="left">
+            <img src="img/mdpick.PNG" alt="cherry blossom fashion" />
+            <div class="txt">
+              <p>
+                <span>The Cherry Blossom Runway</span><br />
+                “모두가 꽃을 보러 올 때, 꽃들이 당신을 바라보게 하세요.” 흔한
+                피크닉이 아닌, 당신의 품격이 완성되는 벚꽃 시즌의 주인공으로
+                초대합니다.
+              </p>
+              <p>featuring : Alexander McQueen, Needle & Thread</p>
+            </div>
+          </div>
+          <div class="right">
+            <ul class="picks">
+              <li>
+                <div>
+                  <img src="img/Kiehl's sunblock.png" alt="kiehl's sunblock" />
+                </div>
+                <p>
+                  <span>Sisley Phyto Teint Perfection</span><br />
+                  눈부신 광채를 선사하는 매트 파운데이션, 탁월한 지속력, 원하는
+                  커버 효과
+                </p>
+              </li>
+              <li>
+                <div>
+                  <img src="img/hermes-scarf2.jpg" alt="hermes scarf" />
+                </div>
+                <p>
+                  <span>Hermes Grand Galop Scarf</span><br />
+                  병오년 벚꽃축제에 어울릴 playful한 봄 아이템
+                </p>
+              </li>
+              <li>
+                <div>
+                  <img src="img/shoes4.jpg" alt="jimmy choo bing 100" />
+                </div>
+                <p>
+                  <span>Jimmy Choo Bing 100 Mule</span><br />Jimmy Choo로
+                  벚꽃길만 걸으세요
+                </p>
+              </li>
+              <li>
+                <div>
+                  <img
+                    src="img/perfume2-removebg-preview.png"
+                    alt="miss dior perfume"
+                  />
+                </div>
+                <p>
+                  <span>Christian Dior Miss Dior</span><br />
+                  벚꽃보다 더 향기롭게 해줄 당신의 향기
+                </p>
+              </li>
+              <li>
+                <div>
+                  <img src="img/gucci sunglasses.jpg" alt="gucci sunglasses" />
+                </div>
+                <p>
+                  <span>Gucci Pilot Frame Sunglasses</span><br />
+                  눈부신 봄 햇빛 아래 완성되는 독보적인 아우라
+                </p>
+              </li>
+            </ul>
+            <div class="arrows">
+              <div class="lft">
+                <a href="#1"><i class="fa-solid fa-chevron-left"></i></a>
+              </div>
+              <div class="rght">
+                <a href="#1"><i class="fa-solid fa-chevron-right"></i></a>
+              </div>
+            </div>
+            <div class="pages">
+              <ul class="dots">
+                <li><i class="fa-solid fa-circle"></i></li>
+                <li><i class="fa-solid fa-circle"></i></li>
+                <li><i class="fa-solid fa-circle"></i></li>
+                <li><i class="fa-solid fa-circle"></i></li>
+                <li><i class="fa-solid fa-circle"></i></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- section con03 -->
+
+      <section id="con03">
+      <h2>Food & Beverage</h2>
+      <ul class="con03-fnb">
+        <li>
+          <a href="#">
+            <div class="con03-btn">View More</div>
+            <img src="img/con03-스테이크.jpg" alt="" />
+          </a>
+          <div class="con03-text">
+            <h3>Premium Steak</h3>
+            <p>완벽하게 구워낸<br />프리미엄 스테이크의 깊은 풍미</p>
+          </div>
+        </li>
+
+        <li class="up">
+          <a href="#1">
+            <div class="con03-btn">View More</div>
+            <img src="img/con03-다이닝.png" alt="" />
+          </a>
+          <div class="con03-text">
+            <h3>Fine Dining</h3>
+            <p>셰프의 손끝에서 완성되는<br />특별한 미식 경험</p>
+          </div>
+        </li>
+
+        <li>
+          <a href="#1">
+            <div class="con03-btn">View More</div>
+            <img src="img/con03-한식.png" alt="" />
+          </a>
+          <div class="con03-text">
+            <h3>Modern & Refined</h3>
+            <p>전통과 현대적인 감각이 만난<br />새로운 한식의 세계</p>
+          </div>
+        </li>
+
+        <li class="up">
+          <a href="#1">
+            <div class="con03-btn">View More</div>
+            <img src="img/con03-디저트.png" alt="" />
+          </a>
+          <div class="con03-text">
+            <h3>Coffee & Dessert</h3>
+            <p>여유로운 순간을 채우는<br />달콤한 디저트와 커피</p>
+          </div>
+        </li>
+
+        <li>
+          <a href="#1">
+            <div class="con03-btn">View More</div>
+            <img src="img/con03-양식.png" alt="" />
+          </a>
+          <div class="con03-text">
+            <h3>The Golden Gourmet</h3>
+            <p>엄선된 고메 레시피가 선사하는<br />이국적인 설렘</p>
+          </div>
+        </li>
+
+        <li class="up">
+          <a href="#1">
+            <div class="con03-btn">View More</div>
+            <img src="img/con03-카페.png" alt="" />
+          </a>
+          <div class="con03-text">
+            <h3>Urban Cafe</h3>
+            <p>도심 속 감각적인 분위기에서<br />커피와 함께 머무는 공간</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="con03-mo">
+      <h2>Food & Beverage</h2>
+
+      <div class="con03-wrap">
+        <!-- 큰 이미지 -->
+        <ul class="con03-large">
+          <li>
+            <img src="img/con03-스테이크.jpg" alt="" />
+            <div class="con03-mo-text">
+              <h3>Premium Steak</h3>
+              <p>완벽하게 구워낸<br />프리미엄 스테이크의 깊은 풍미</p>
+              <a href="#" class="con03-mo-btn">View More</a>
+            </div>
+          </li>
+
+          <li>
+            <img src="img/con03-다이닝.png" alt="" />
+            <div class="con03-mo-text">
+              <h3>Fine Dining</h3>
+              <p>셰프의 손끝에서 완성되는<br />특별한 미식 경험</p>
+              <a href="#" class="con03-mo-btn">View More</a>
+            </div>
+          </li>
+
+          <li>
+            <img src="img/con03-한식.png" alt="" />
+            <div class="con03-mo-text">
+              <h3>Modern & Refined</h3>
+              <p>전통과 현대적인 감각이 만난<br />새로운 한식의 세계</p>
+              <a href="#" class="con03-mo-btn">View More</a>
+            </div>
+          </li>
+
+          <li>
+            <img src="img/con03-디저트.png" alt="" />
+            <div class="con03-mo-text">
+              <h3>Coffee & Dessert</h3>
+              <p>여유로운 순간을 채우는<br />달콤한 디저트와 커피</p>
+              <a href="#" class="con03-mo-btn">View More</a>
+            </div>
+          </li>
+
+          <li>
+            <img src="img/con03-양식.png" alt="" />
+            <div class="con03-mo-text">
+              <h3>The Golden Gourmet</h3>
+              <p>엄선된 고메 레시피가 선사하는<br />이국적인 설렘</p>
+              <a href="#" class="con03-mo-btn">View More</a>
+            </div>
+          </li>
+
+          <li>
+            <img src="img/con03-카페.png" alt="" />
+            <div class="con03-mo-text">
+              <h3>Urban Cafe</h3>
+              <p>도심 속 감각적인 분위기에서<br />커피와 함께 머무는 공간</p>
+              <a href="#" class="con03-mo-btn">View More</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- 버튼 (썸네일) -->
+        <ul class="con03-thumb">
+          <li class="on"></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+    </section>
+
+      <!-- section con04 -->
+      <section id="con04">
+      <div class="visit">
+        <p class="guide">백화점 오시는 길 안내</p>
+        <p class="address">서울특별시 강서구 화곡로 149 <br>Dear.u백화점</p>
+        <ul>
+          <li>
+            <span>지하철</span>
+            <p>5호선 화곡역 7번 출구 연결</p>
+          </li>
+          <li>
+            <span>버스</span>
+            <p>화곡역 7번 출구 A</p>
+          </li>
+          <li>
+            <span>주차장 이용안내</span>
+            <p>백화점 정문 우측 50m <br>(10분당 1,000원) </p>
+          </li>
+        </ul>
+        <a href="sub04.html" class="more">
+          <span>VIEW MORE</span> <i class="fa-solid fa-arrow-right"></i></a>
+        </a>
+      </div>  
+      <div class="map">
+       <img src="img/con04_bg.png" alt="백화점 맵">
+     </div>
+    </section>
+    </div>
+    
+    <footer>
+      <div class="footer_inner">
+        <div class="footer_left">
+          <h2 class="footer_logo"><img src="img/logo_wh.png" alt=""></h2>
+          <ul class="footer_nav">
+            <li><a href="#">이용약관</a></li>
+            <li class="under"><a href="#">개인정보처리방침</a></li>
+            <li><a href="#">고객센터</a></li>
+          </ul>
+          <p>서울특별시 강서구 화곡로 149 </p>
+          <p>COPYRIGHT DEAR.U Department Store. ALL RIGHTS RESERVED.</p>
+        </div>
+        <ul class="footer_sns">
+          <li><a href="#"><i class="fa-brands fa-instagram"></i></a></i></li>
+          <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-app-store"></i></a></li>
+        </ul>
+      </div>
+    </footer>
+    <button class="top_btn">
+      <a href="#">Top</a>
+    </button>
+
+    
+
+  </body>
+</html>
